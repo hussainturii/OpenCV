@@ -1,0 +1,17 @@
+# Video files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+
+# Optional local preview files
+*.mpeg
+*.mpg
